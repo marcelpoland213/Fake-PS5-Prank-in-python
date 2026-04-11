@@ -14,8 +14,13 @@ We made it a thing!!
 ## Installation Steps
 
 1- Install [Python](https://www.python.org/downloads/release/python-3150a8/)!
+
 2- Install the Necessary Libraries with the following command: `python.exe -m pip install pygame opencv-python`
+
 3- Download the repository with `git clone https://github.com/marcelpoland213/Fake-PS5-Prank-in-python.git`. 
+
 3a- If you see an error like the following, 
+
 ![Git Not Found](https://raw.githubusercontent.com/marcelpoland213/Fake-PS5-Prank-in-python/refs/heads/fixes/assets/git_not_found.png)
+
 That means you must install [Git](https://git-scm.com/)
