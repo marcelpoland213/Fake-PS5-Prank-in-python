@@ -21,7 +21,7 @@ We made it a thing!!
 
 3a- If you see an error like the following, 
 
-![Git Not Found](https://raw.githubusercontent.com/marcelpoland213/Fake-PS5-Prank-in-python/refs/heads/fixes/assets/git_not_found.png)
+![Git Not Found](https://raw.githubusercontent.com/marcelpoland213/Fake-PS5-Prank-in-python/refs/heads/main/assets/git_not_found.png)
 
 That means you must install [Git](https://git-scm.com/)
 
