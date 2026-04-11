@@ -24,3 +24,12 @@ We made it a thing!!
 ![Git Not Found](https://raw.githubusercontent.com/marcelpoland213/Fake-PS5-Prank-in-python/refs/heads/fixes/assets/git_not_found.png)
 
 That means you must install [Git](https://git-scm.com/)
+
+4- To run it, open a terminal and run the following, `python main.py`. 
+
+5- If this is successful and you wish to make it happen on startup, copy the file path wtih this repository in it. Create a batch script with the following content:
+
+```
+@echo off
+python.exe {PATH_GOES_HERE}\main.py
+```
